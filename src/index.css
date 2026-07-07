@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+
+body {
+  font-family: "Comic Neue", cursive;
+  margin: 0;
+  padding: 0;
+}
+
+.pacifico {
+  font-family: "Pacifico", cursive;
+}
